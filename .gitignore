@@ -1,0 +1,10 @@
+node_modules
+dist
+*.local
+# GRID hackathon data — NEVER commit raw data (license: hackathon-only, no redistribution)
+grid-data/
+stl-hackathon-2026-grid-starter/
+*.zst
+*.jsonl
+*.parquet
+*.duckdb
